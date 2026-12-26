@@ -1,0 +1,56 @@
+{
+  "assets": {
+    "RELEASE_NOTES.md": {
+      "sha256": "80eeed63775d2626017e5758e83467c6a6161d6c28bd4e7937eb04ae902ce71d",
+      "size": 6437
+    },
+    "SHA256SUMS": {
+      "sha256": "14b7f25badccfec133051af0f4d556c43c0526a55890819f6f28c8e870132db6",
+      "size": 797
+    },
+    "SHA256SUMS.sigstore.json": {
+      "sha256": "bc58a357581a20fee9b78f69651ef0a89116e52fd7092dfd595db7587c5eea37",
+      "size": 10616
+    },
+    "install.ps1": {
+      "sha256": "5e204dda7871c8ae6e6d7ab6d21f4f66450bcaf127a364698f67c8db2ad33a1d",
+      "size": 8651
+    },
+    "install.sh": {
+      "sha256": "411d14ffcf6be3798c567167d04a3111f364d0bdd1212b923f63e0320ffde199",
+      "size": 19107
+    },
+    "relayer-release.json": {
+      "sha256": "7c9e1aae7a827cf49b8d5ed4234bced9006fe4f74d5fc7d8a7d656a65ae1bdac",
+      "size": 1093
+    },
+    "render.yaml": {
+      "sha256": "3ff4866b92c8f1f4e74963a5eea21712864a1b3fa81ad01d4cae258144790e2d",
+      "size": 1226
+    },
+    "trustody-relayer-linux-aarch64": {
+      "sha256": "ccf1d24a641da1497c7cc714a98c30578f74931d1a8639b92def6c12eb5a4eee",
+      "size": 9913368
+    },
+    "trustody-relayer-linux-x86_64": {
+      "sha256": "7937c2ed2d47eb0e6e24b89e80acff88826b9ed2e860090ac3cc6041ef6a5249",
+      "size": 9782688
+    },
+    "trustody-relayer-macos-universal": {
+      "sha256": "7aaa4634f04b89194f3d0345c6c10862fdba7be1d2d8c61bfa27294607f6b460",
+      "size": 16450224
+    },
+    "trustody-relayer-windows-x86_64.exe": {
+      "sha256": "45674859214faec8e1a2d8ea7bca6c6d68469b5ea13442f8cd072c14152dd105",
+      "size": 8328192
+    }
+  },
+  "image": "ghcr.io/trustodywallet/trustody-relayer@sha256:ffca55303f0481961467c5ec55ad1aa69902dab994e7990c212c5892e2c6e414",
+  "repository": "TrustodyWallet/trustody-relayer",
+  "run_id": "51899128431",
+  "schema": 1,
+  "source_commit": "1e36d8a1b275819488f261f70b0271a3ba4fc040",
+  "tag": "relayer-v0.3.0",
+  "version": "0.3.0",
+  "workflow": "accord-vault/safe-custody/.github/workflows/relayer-release.yml@refs/tags/relayer-v0.3.0"
+}
